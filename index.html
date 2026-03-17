@@ -1,0 +1,707 @@
+<html lang="ru"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Официальный сайт Лаки Бир | Lucky Bear — казино-бот в Telegram с бонусами и быстрыми выплатами!</title>
+	<meta name="description" content="Lucky Bear (Лаки Бир) — официальный казино-бот в Telegram с моментальными выплатами, щедрым бонусом за регистрацию и лицензированными играми. Запускай бота и начинай играть прямо сейчас.">
+    <meta name="keywords" content="luckybear,лаки бир казик,lucky bear казик,lucky bear бот,лаки бир бот,лакибир регистрация,luckybear промокод,лаки бир казино,казино,lucky bear,лаки бир,казино,игровые автоматы,слоты,бонусы казино,играть онлайн,казино в телеграм,лакибир слоты,luckybear tg,лакибир бот,lucky bear бот,бот игр лакибир,бот казино lucky bear в телеграм,лакибир тг,telegram casino bot,бот казино в телеграмме">
+    <link rel="icon" type="image/png" href="./images/favicon.png">
+	<meta name="robots" content="index, follow">
+	<meta property="og:locale" content="ru_RU">
+	<link rel="dns-prefetch" href="https://fonts.googleapis.com/">
+	<meta property="og:type" content="website">
+	<meta name="generator" content="WordPress 6.5.5">
+
+<style>
+    :root {
+    --bg-color: #0d1018;
+    --primary-blue: #2b7fff;
+    --card-bg: rgba(28, 35, 49, 0.8);
+    --text-color: #ffffff;
+    --text-secondary: rgba(255, 255, 255, 0.7);
+    --border-color: rgba(255, 255, 255, 0.1);
+    --grid-color: rgba(25, 41, 79, 0.2);
+    --glow-color: #2b7fff;
+    --footer-bg: rgba(13, 16, 24, 0.9);
+}
+
+        
+@font-face {
+
+font-family: 'Widlock Trial';
+
+
+
+src: url('fonts/Widocktrialbold.woff2') format('woff2'),
+
+url('fonts/Widocktrialbold.otf') format('opentype');
+
+ font-weight: bold;
+
+font-style: normal;
+ font-display: swap;
+
+}
+
+@font-face {
+    font-family: 'FindSans Pro';
+    src: url('fonts/FindSansPro-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'FindSans Pro', sans-serif;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.background-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.background-grid {
+    width: 100%;
+    height: 100%;
+    background-image:
+        linear-gradient(var(--grid-color) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-color) 1px, transparent 1px);
+    background-size: 40px 40px;
+    position: absolute;
+    filter: blur(1px);
+}
+
+.background-image.roulette-bg {
+    position: absolute;
+    width: 700px;
+    height: 700px;
+    right: -150px;
+    bottom: -300px;
+    background-image: url('images/roulete.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    opacity: 0.3;
+    filter: blur(10px);
+    z-index: 0;
+}
+
+.background-image.autom-bg {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    left: -100px;
+    bottom: -150px;
+    background-image: url('images/autom.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    opacity: 0.2;
+    filter: blur(5px);
+    z-index: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* --- Header --- */
+header {
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    background-color: rgba(13, 16, 24, 0.8);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+    border-bottom: 1px solid rgba(43, 127, 255, 0.3);
+    box-shadow: 0 0 5px rgba(43, 127, 255, 0.15);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    flex-shrink: 0;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+    display: block;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    font-size: 16px;
+}
+
+.nav-links a {
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-blue);
+}
+
+.login-btn {
+    background-color: var(--primary-blue);
+    color: var(--text-color);
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s;
+    border: 2px solid var(--primary-blue);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.login-btn:hover {
+    background-color: transparent;
+    color: var(--primary-blue);
+}
+
+.btn-icon {
+    height: 20px;
+    width: auto;
+}
+
+/* --- Hero Section --- */
+.hero {
+    padding: 80px 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 80px);
+}
+
+.hero-logo {
+    width: 220px;
+    height: auto;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    margin-bottom: 20px;
+}
+
+.hero h1 .subtitle {
+    font-family: 'Widlock Trial', sans-serif;
+    font-weight: bold;
+    font-size: 28px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--text-color);
+    display: block;
+    margin-bottom: 10px;
+}
+
+.hero h1 .main-title {
+    font-family: 'Widlock Trial', sans-serif;
+    font-weight: bold;
+    font-size: 48px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--primary-blue);
+}
+
+.text-glow {
+    text-shadow: 0 0 5px var(--glow-color), 0 0 10px rgba(43, 127, 255, 0.5);
+}
+
+.hero p {
+    font-size: 18px;
+    color: var(--text-secondary);
+    max-width: 500px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+/* --- Sections --- */
+.section {
+    padding: 80px 0;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.section-title {
+    font-family: 'Widlock Trial', sans-serif;
+    font-size: 36px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 60px;
+    letter-spacing: 1.5px;
+}
+.section-title .highlight {
+    color: var(--primary-blue);
+}
+
+/* --- Grids --- */
+.features-grid, .games-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+
+/* --- Feature Cards --- */
+.feature-card {
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    transition: all 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.feature-card:hover {
+    border-color: var(--primary-blue);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 25px;
+}
+.feature-card h3 {
+    color: var(--primary-blue);
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+.feature-card p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* --- Game Cards --- */
+.game-card {
+    background: var(--card-bg);
+    border-radius: 24px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--border-color);
+    transition: all 0.3s;
+    transform: translateY(0);
+}
+.game-card:hover {
+    border-color: var(--primary-blue);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.game-image-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 100%;
+    background-color: transparent;
+    border-radius: 24px;
+    overflow: hidden;
+    margin-bottom: 25px;
+    box-shadow: 0 0 15px rgba(43, 127, 255, 0.3);
+}
+
+.game-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 24px;
+    transition: transform 0.3s ease;
+}
+
+.game-card:hover .game-image {
+    transform: scale(1.05);
+}
+
+.game-card-content {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    text-align: left;
+}
+.game-card-content p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+.play-btn {
+    background-color: var(--primary-blue);
+    color: var(--text-color);
+    padding: 14px 20px;
+    border-radius: 16px;
+    text-align: center;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    border: 2px solid var(--primary-blue);
+}
+.play-btn:hover {
+    background-color: transparent;
+    color: var(--primary-blue);
+}
+.btn { padding: 15px 35px; border-radius: 8px; font-weight: bold; font-size: 16px; cursor: pointer; transition: all 0.3s; }
+.btn-primary { background-color: var(--primary-blue); color: var(--text-color); border: 2px solid var(--primary-blue); }
+.btn-primary:hover { background-color: #256ddc; }
+.btn-secondary { background-color: transparent; color: var(--text-color); border: 2px solid rgba(255, 255, 255, 0.5); }
+.btn-secondary:hover { background-color: rgba(255, 255, 255, 0.1); border-color: #fff; }
+
+/* --- Footer --- */
+footer {
+    padding: 80px 0 40px 0;
+    margin-top: 50px;
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+    background-color: var(--footer-bg);
+    backdrop-filter: blur(5px);
+    position: relative;
+    z-index: 1;
+}
+.footer-logo { display: flex; justify-content: center; align-items: center; margin-bottom: 25px; }
+.footer-logo img { height: 35px; width: auto; }
+footer .disclaimer { color: var(--text-secondary); margin-bottom: 25px; font-size: 15px; }
+.footer-nav { display: flex; justify-content: center; gap: 40px; margin-bottom: 30px; padding-bottom: 30px; border-bottom: 1px solid var(--border-color); }
+.footer-nav a:hover { color: var(--primary-blue); }
+.copyright { font-size: 14px; color: var(--text-secondary); }
+
+/* --- Адаптивность --- */
+@media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hero { padding: 60px 0; }
+    .hero-logo { width: 180px; }
+    .hero h1 .main-title { font-size: 36px; }
+    .hero h1 .subtitle { font-size: 22px; }
+    .hero p { font-size: 16px; }
+    .section-title { font-size: 28px; }
+    .hero-buttons { flex-direction: column; width: 80%; }
+    .logo img { height: 35px; }
+    .background-image.roulette-bg,
+    .background-image.autom-bg,
+    .background-image.plane-bg {
+        display: none;
+    }
+
+    .login-btn {
+        padding: 10px 20px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-logo { width: 150px; }
+    .hero h1 .main-title { font-size: 32px; }
+    .hero h1 .subtitle { font-size: 20px; }
+    .section-title { font-size: 24px; }
+    .btn { width: 100%; }
+    .footer-nav { flex-direction: column; gap: 15px; }
+
+    .logo img {
+        height: 32px;
+    }
+    .login-btn {
+        padding: 10px 15px;
+        font-size: 14px;
+        gap: 5px;
+    }
+    .btn-icon {
+        height: 16px;
+    }
+}
+</style>
+</head>
+<body>
+
+    <div class="background-container">
+        <div class="background-grid"></div>
+        <div class="background-image roulette-bg"></div>
+        <div class="background-image autom-bg"></div>
+        <div class="background-image plane-bg"></div>
+    </div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    <img src="images/logo-full.png" alt="Lucky Bear Casino Logo">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#games">Игры</a></li>
+                    <li><a href="#features">Акции</a></li>
+                    <li><a href="./reg.html">Контакты</a></li>
+                </ul>
+                <a href="./login.html" class="login-btn">
+                    <img src="images/tg-icon.png" alt="Telegram" class="btn-icon">
+                    Бот Телеграм
+                </a>
+            </nav>
+        </div>
+    </header>
+
+<main>
+        <section class="hero">
+            <img src="images/work.png" alt="Lucky Bear Casino Main Logo" class="hero-logo">
+            <h1>
+                <span class="subtitle">Добро пожаловать в</span>
+                <span class="main-title text-glow">Lucky Bear Бот казино в Телеграм</span>
+            </h1>
+<p>Онлайн-казино Лаки Бир переносит атмосферу азартных игр прямо в Telegram-бот и делает игру максимально доступной. Здесь игровые автоматы, слоты и бонусы казино собраны в одном месте, а стартовать можно за пару минут. Забирайте приветственный пакет — до 460% к первому депозиту и 200 фриспинов, чтобы начать играть онлайн уже сейчас.</p>
+            <div class="hero-buttons">
+                <a href="./reg.html" class="btn btn-primary">Играть на сайте</a>
+                <a href="#games" class="btn btn-secondary">Посмотреть игры</a>
+            </div>
+        </section>
+
+        <section id="games" class="section">
+            <div class="container">
+                <h2 class="section-title">Выбери свою <span class="highlight text-glow">любимую</span> игру</h2>
+                <div class="games-grid">
+                    <div class="game-card"> 
+                        <div class="game-image-wrapper">
+                            <img src="images/tapi.jpg" alt="Игра TAPINATA" class="game-image">
+                        </div>
+                        <div class="game-card-content"> 
+                            <p>Одним уверенным касанием разбейте яркую пиньяту и попробуйте сорвать солидный приз. Каждое точное попадание открывает новые награды, а игровой процесс остаётся динамичным и захватывающим до самого конца раунда.</p>
+                            <a href="./reg.html" class="play-btn">Играть →</a> 
+                        </div> 
+                    </div>
+                    <div class="game-card"> 
+                        <div class="game-image-wrapper">
+                            <img src="images/avia.jpg" alt="Название игры 2" class="game-image">
+                        </div>
+                        <div class="game-card-content"> 
+                            <p>Следите за полётом самолёта и вовремя фиксируйте выигрыш, пока он не исчез. Чем дольше лайнер держится в воздухе, тем выше множитель, а значит и потенциальная сумма на вашем счёте становится заметно больше.</p>
+                            <a href="./reg.html" class="play-btn">Играть →</a> 
+                        </div> 
+                    </div>
+                    <div class="game-card"> 
+                        <div class="game-image-wrapper">
+                            <img src="images/towers.jpg" alt="Название игры 3" class="game-image">
+                        </div>
+                        <div class="game-card-content"> 
+                            <p>Поднимайтесь всё выше по денежной лестнице, проходя этап за этапом и выбирая удачный маршрут. Каждый следующий шаг увеличивает возможный выигрыш, но рискованные клетки делают игру ещё более напряжённой.</p>
+                            <a href="./reg.html" class="play-btn">Играть →</a> 
+                        </div> 
+                    </div>
+                    <div class="game-card"> 
+                        <div class="game-image-wrapper">
+                            <img src="images/pump.jpg" alt="Название игры 4" class="game-image">
+                        </div>
+                        <div class="game-card-content"> 
+                            <p>Раскачивайте множители до максимума и следите, как растёт шанс на крупную выплату. Удерживайте кнопку, усиливайте персонажа и постепенно подводите игровой раунд к действительно впечатляющему джекпоту.</p> 
+                            <a href="./reg.html" class="play-btn">Играть →</a> 
+                        </div> 
+                    </div>
+                    <div class="game-card"> 
+                        <div class="game-image-wrapper">
+                            <img src="images/mines.jpg" alt="Название игры 5" class="game-image">
+                        </div>
+                        <div class="game-card-content"> 
+                            <p>Проверьте удачу на поле, где спрятаны мины и ценные призы. Открывайте ячейки одну за другой, собирайте драгоценные камни и увеличивайте банк, стараясь не попасть в опасные ловушки.</p> 
+                            <a href="./reg.html" class="play-btn">Играть →</a> 
+                        </div> 
+                    </div>
+                    <div class="game-card"> 
+                        <div class="game-image-wrapper">
+                            <img src="images/rings.jpg" alt="Название игры 6" class="game-image">
+                        </div>
+                        <div class="game-card-content"> 
+                            <p>Войдите в мифические чертоги Олимпа и испытайте силу богов в игре на множители. Зевс и другие жители Олимпа подготовили щедрые награды, а каждый раунд способен приятно удивить итоговым результатом.</p> 
+                            <a href="./reg.html" class="play-btn">Играть →</a> 
+                        </div> 
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+<section id="features" class="section">
+    <div class="container">
+        <h2 class="section-title">Почему игроки выбирают <span class="highlight text-glow">Lucky Bear Casino</span></h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <img src="images/icon-bonus.png" alt="Бонус" class="feature-icon">
+                <h3>Бонус 500%</h3>
+<p>Ваш первый депозит может вырасти в 5 раз, что даёт отличный запас для старта и теста популярных развлечений. Это удобный способ быстрее нарастить баланс и открыть доступ к топовым слотам с высокими коэффициентами.</p>
+            </div>
+            <div class="feature-card">
+                <img src="images/icon-payouts.png" alt="Выплаты" class="feature-icon">
+                <h3>Выплаты за минуту</h3>
+<p>Современная платёжная система помогает выводить деньги практически моментально и без лишней бюрократии. Средства обычно приходят очень быстро, поэтому ожидание не отвлекает от игрового процесса.</p>
+            </div>
+            <div class="feature-card">
+                <img src="images/icon-games.png" alt="Игры" class="feature-icon">
+                <h3>100+ развлечений</h3>
+<p>Обширный каталог объединяет классические слоты, live казино и эксклюзивные игровые автоматы с прогрессивными джекпотами. Библиотека регулярно обновляется, поэтому интересные новинки появляются постоянно.</p>
+            </div>
+            <div class="feature-card">
+                <img src="images/icon-security.png" alt="Безопасность" class="feature-icon">
+                <h3>Полная защита</h3>
+<p>Продвинутое шифрование и лицензированная платформа создают высокий уровень безопасности для персональных данных и всех финансовых операций. Пользователи могут сосредоточиться на игре, не переживая за конфиденциальность.</p>
+            </div>
+            <div class="feature-card">
+                <img src="images/icon-vip.png" alt="VIP" class="feature-icon">
+                <h3>VIP-уровень</h3>
+<p>Для активных игроков предусмотрена привилегированная программа с расширенными преимуществами. Персональный менеджер, кешбэк до 20% и закрытые предложения делают участие в VIP-уровне особенно выгодным.</p>
+            </div>
+            <div class="feature-card">
+                <img src="images/icon-mobile.png" alt="Мобильная версия" class="feature-icon">
+                <h3>Игра везде</h3>
+<p>Адаптивный интерфейс и использование через Telegram позволяют комфортно играть на смартфоне, планшете и компьютере. Платформа стабильно работает на разных устройствах и сохраняет удобную навигацию.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h3 class="section-title">Интеграция с <span class="highlight text-glow">Telegram Lucky Bear Bot</span></h3>
+<p>Telegram-бот Lucky Bear Casino — это современная игровая среда внутри привычного мессенджера. Войти можно по Telegram-ID, через TonConnect, email или номер телефона, а сам интерфейс остаётся быстрым, понятным и удобным даже для новых пользователей. Такой формат делает Lucky Bear бот особенно практичным для ежедневной игры.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h3 class="section-title">Верификация в <span class="highlight text-glow">казино LuckyBear</span></h3>
+<p>Для полного доступа к функциям платформы в казино LuckyBear применяется стандартная процедура KYC (Know Your Customer). Нужно загрузить документ, подтверждающий личность, а в отдельных случаях дополнительно предоставить сведения о происхождении средств. Обычно проверка занимает до 48 часов, а все основные условия заранее указаны в правилах сервиса.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Главные преимущества <span class="highlight text-glow">LuckyBear</span> бота</h2>
+<p>Тысячи игроков из стран СНГ выбирают именно <strong>казино Lucky Bear</strong> за удобство, стабильную работу, надёжность и привлекательную бонусную программу. Платформа хорошо подходит как новичкам, так и тем, кто уже давно играет онлайн.</p>
+
+<h3>Надежная защита данных</h3>
+<p>Используются технологии шифрования банковского уровня, которые защищают ваши платежи и конфиденциальную информацию от постороннего доступа. Регистрация по Telegram-ID без лишних формальностей дополнительно повышает уровень приватности и упрощает старт.</p>
+
+<h4>Щедрая бонусная система</h4>
+<p><strong>Лаки Бир (Lucky Bear)</strong> предлагает выгодную систему поощрений для новых и постоянных пользователей. Новые игроки получают стартовый пакет бонусов, включая фриспины и увеличение депозита, а постоянные участники могут рассчитывать на кешбэк, персональные предложения и приглашения в VIP-программы.</p>
+
+<h5>Поддержка 24/7</h5>
+<p>Служба поддержки работает круглосуточно и отвечает прямо в чате бота без долгого ожидания. Операторы помогают решать технические, игровые и финансовые вопросы, поддерживая высокий стандарт сервиса в любое время суток.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h3 class="section-title">Игровая галерея Lucky Bear: развлечения в вашем кармане</h3>
+<p>Каталог <strong>Lucky Bear казино бота</strong> включает популярные игры от ведущих мировых провайдеров: NetEnt, Pragmatic Play, Evolution Gaming и других известных студий. Благодаря этому пользователи получают доступ к большому выбору качественного контента в одном месте.</p>
+
+<h3>Видеослоты всех жанров</h3>
+<h4>Слоты и игровые автоматы</h4>
+<p>Десятки и сотни слотов представлены в разных тематиках: от классических «фруктов» до современных 3D-автоматов с бонусными раундами, специальными функциями и крупными джекпотами. Новые релизы появляются регулярно, поэтому выбор остаётся актуальным.</p>
+
+<h4>Классические казино-игры</h4>
+<p>Европейская и американская рулетка, блэкджек, покер и баккара с реалистичной графикой и понятными правилами подходят и новичкам, и опытным игрокам. Такой набор делает игровую библиотеку более универсальной и разнообразной.</p>
+
+<h5>Live-казино с реальными дилерами</h5>
+<p>Онлайн-трансляции из студий с живыми крупье позволяют прочувствовать атмосферу настоящего казино. Рулетка, блэкджек, игровые шоу и другие форматы доступны прямо через Telegram, без необходимости устанавливать дополнительное приложение.</p>
+    </div>
+</section>
+
+<section class="section">
+	<div class="container">
+        <h2 class="section-title">Как начать играть в казино-боте Lucky Bear: пошаговое руководство</h2>
+<p>Погрузиться в мир азартных игр вместе с нашим медведем действительно просто и удобно. Следуйте нескольким понятным шагам — и уже через несколько минут вы окажетесь в игровом лобби Lucky Bear, где можно выбрать слоты, бонусы казино и другие развлечения.</p>
+
+<h3>Шаг 1: Найдите официального бота в Telegram</h3>
+<p>Запустите Telegram и в строке поиска введите <strong>@luckybear_bot</strong> либо перейдите по ссылке с официального канала <strong>Lucky Bear</strong>. Важно сохранять внимательность, потому что в сети встречаются поддельные боты, поэтому используйте только проверенные источники проекта.</p>
+
+<h3>Шаг 2: Регистрация и получение приветственного бонуса</h3>
+<p>Нажмите «Старт» или «Регистрация», чтобы быстро создать аккаунт игрока. Ваш Telegram-профиль становится уникальным игровым идентификатором, а сам процесс занимает считанные секунды. После этого можно активировать приветственный бонус прямо в меню бота.</p>
+
+<h3>Шаг 3: Пополнение баланса любым удобным способом</h3>
+<p>Для внесения депозита доступны банковские карты (Visa, Mastercard), электронные кошельки (Qiwi, ЮMoney), мобильные платежи и криптовалюты (USDT, Bitcoin и другие). Средства обычно зачисляются быстро, поэтому переход к игре не занимает много времени.</p>
+
+<h3>Шаг 4: Выберите игру и выводите выигрыши</h3>
+<p>Откройте список игр, найдите подходящий раздел и начинайте игровой сеанс в удобном темпе. Когда захотите забрать выигрыш, оформите заявку на вывод — деньги поступят на выбранный реквизит в короткие сроки.</p>
+
+<h2>Часто задаваемые вопросы (FAQ) о Lucky Bear</h2>
+
+<h4>Надежен ли бот Lucky Bear?</h4>
+<p>Да, <strong>Lucky Bear</strong> позиционируется как защищённая и проверенная игровая платформа. Здесь используется лицензированное программное обеспечение с контролем честности, что помогает обеспечить прозрачный и понятный игровой процесс.</p>
+
+<h4>Как быстро приходят выплаты?</h4>
+<p>Запросы на вывод обрабатываются оперативно — чаще всего в диапазоне от 5 до 15 минут. Во многих случаях средства поступают практически сразу, поэтому Lucky Bear остаётся привлекательным вариантом для активных игроков.</p>
+
+<h4>Нужно ли устанавливать приложение?</h4>
+<p>Нет, отдельное приложение не требуется. Все функции доступны прямо в вашем Telegram-клиенте — на смартфоне, планшете или ПК. Интерфейс адаптирован под разные диагонали экранов и остаётся удобным в ежедневном использовании.</p>
+
+<h2>Присоединяйтесь к команде победителей Lucky Bear!</h2>
+
+<p>Не упускайте шанс испытать удачу и попробовать изменить свою финансовую историю в удобном формате. <strong>Lucky Bear (Лаки Бир)</strong> — это не просто бот-казино, а полноценная игровая экосистема с быстрой обработкой выплат, прозрачными алгоритмами и внимательным отношением к игрокам.</p>
+<p>Запустите <strong>Lucky Bear бота</strong> в Telegram и начните игру уже сейчас — возможно, именно сегодня удача окажется на вашей стороне, а следующий выигрыш станет по-настоящему заметным.</p>
+	</div>
+</section>
+
+        <section class="section">
+		<div class="container">
+        <h3 class="section-title">Отзывы <span class="highlight text-glow">о Lucky Bear</span></h3>
+<p><strong>Александр:</strong> Регистрация аккаунта заняла совсем немного времени, а поддержка ответила быстро и по делу. Разобраться в интерфейсе оказалось легко, а выигрыш поступил на кошелёк достаточно оперативно.</p>
+
+<p><strong>Дмитрий:</strong> Платформа производит хорошее впечатление и работает стабильно. Все основные действия понятны, выводы проходят без затяжек, а раздел live-казино особенно радует качественной подачей.</p>
+
+<p><strong>Сергей:</strong> Сильнее всего понравился выбор развлечений, особенно слоты и игровые автоматы. Интерфейс интуитивный, поэтому даже новичок быстро поймёт, как начать играть и вывести деньги.</p>
+
+<p><strong>Мария:</strong> Обычно редко оставляю отзывы о казино, но здесь всё оказалось достаточно удобно и прозрачно. Бонусы действительно начисляются, условия понятные, а вывести средства получилось без лишних сложностей.</p>
+        </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-logo">
+                <img src="images/logo-full.png" alt="Lucky Bear Casino Footer Logo">
+            </div>
+            <p class="disclaimer">Играйте ответственно. Только для лиц старше 18 лет.</p>
+            <div class="footer-nav">
+                <a href="./reg.html">Слоты</a>
+                <a href="./reg.html">Live Casino</a>
+                <a href="./reg.html">Бонусы</a>
+                <a href="./reg.html">VIP программа</a>
+            </div>
+            <p class="copyright">© 2026 LuckyBear Casino (Лаки Бир). Все права защищены.</p>
+        </div>
+    </footer>
+
+</body></html>
